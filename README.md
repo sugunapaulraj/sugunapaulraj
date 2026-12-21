@@ -1,13 +1,23 @@
 # Suguna Paulraj
 
-CEO at [Deemwar Monads and Abstractions](https://github.com/deemwar-products), a small software firm in Chennai, India.
+CEO at [Deemwar Monads and Abstractions](https://github.com/deemwar-products), a small software services firm in Chennai, India.
 
-We take over the work your team repeats, and we build software alongside your engineers.
+**You bring the work. We do it with you, and we support it after.**
 
-- **Our open source:** [pgbx](https://github.com/deemwar-products/pgbx) backs up PostgreSQL to S3-compatible storage. [veilpipe](https://github.com/deemwar-products/veilpipe) replaces the passwords and keys it recognises with names before the AI model sees them; it can miss some.
-- **Free to try:** [Spot](https://spot.deemwar.com), an early version for Mac and Windows. Press a key, say what you want, and your computer does it in front of you.
-- **What we need:** people who try these and tell us what breaks, and teams with a real task they want off their hands.
+## Work we take on
 
-More about our work, and where we are heading: [github.com/deemwar-products](https://github.com/deemwar-products)
+- Make AI agents work for your organisation: in your email, calendar, documents, WhatsApp or your own system.
+- Take over a task your team repeats every week.
+- Build software with your engineers, or take the extra work they have no time for.
+- Support what you already run: fixes, upgrades, PostgreSQL backups and the open-source tools we publish.
 
-[deemwar.com](https://deemwar.com) · [io@deemwar.com](mailto:io@deemwar.com)
+## What we are building
+
+Two long-term goals. Neither is released yet.
+
+- A workplace suite to take on Microsoft OneDrive and Google Drive: files, mail and team chat. It does not edit documents. In development.
+- A mobile operating system to take on Android. An early build runs in our simulator. It has not been tested on a real phone.
+
+## Have work for us?
+
+Tell us the task in two or three lines: [io@deemwar.com](mailto:io@deemwar.com) · [deemwar.com](https://deemwar.com)

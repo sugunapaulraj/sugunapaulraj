@@ -11,12 +11,12 @@ CEO at [Deemwar Monads and Abstractions](https://github.com/deemwar-products), a
 - Build software with your engineers, or take the extra work they have no time for.
 - Support what you already run: fixes, upgrades, PostgreSQL backups and the open-source tools we publish.
 
-## What we are building
+## What we build for goodwill
 
-Two long-term goals. Neither is released yet.
+Our work for customers is services and support. We build the software below to be useful, and we are not selling it.
 
-- A workplace suite to take on Microsoft OneDrive and Google Drive: files, mail and team chat. It does not edit documents. In development.
-- A mobile operating system to take on Android. An early build runs in our simulator. It has not been tested on a real phone.
+- **Ready to try:** [OwnShop AI](https://github.com/ownshopai/ownshopai), [Spot](https://spot.deemwar.com) (an early version), [pgbx](https://github.com/deemwar-products/pgbx) and [veilpipe](https://github.com/deemwar-products/veilpipe).
+- **Still being built, not released:** a workplace suite to take on Google Drive, Microsoft OneDrive, Gmail and Teams, and a mobile operating system to take on Android. The mobile system runs only in our simulator so far.
 
 ## Have work for us?
 
